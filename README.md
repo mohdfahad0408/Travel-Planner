@@ -55,6 +55,11 @@ Travel-Planner/
 
 └── README.md          # Project documentation
 
+## 👥 Contributors
+
+- **Shivendra Pratap Singh** — UI/UX
+- **Mohd Fahad** — Frontend
+
 
 
 
